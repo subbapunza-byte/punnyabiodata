@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Punnya Subba — switchable resume and personal biodata portfolio.">
+  <title>Punnya Subba | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Punnya Subba home">
+        <span class="brand-mark">PS</span>
+        <span>Punnya Subba<span class="brand-sub">PERSONAL PORTFOLIO</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <a class="contact-top" href="mailto:1ep24cs113.punnyasubba@gmail.com">Get in touch <span>↗</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> COMPUTER SCIENCE STUDENT · BENGALURU</p>
+          <h1 id="heroTitle">Curious mind.<br><em>Creative builder.</em></h1>
+          <p class="hero-description" id="heroDescription">I’m Punnya Subba, a Computer Science Engineering student interested in AI, machine learning and building useful software experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <button class="button button-quiet" id="downloadButton" type="button">Print / Save PDF <span>↓</span></button>
+          </div>
+          <div class="hero-meta">
+            <span><i class="meta-line"></i> Open to learning opportunities</span>
+            <span class="meta-location">⌖ Bengaluru, India</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="hero-card-top"><span>PROFILE / 01</span><span class="availability"><i></i> STUDENT</span></div>
+          <div class="monogram">PS</div>
+          <p class="card-name">Punnya Subba</p>
+          <p class="card-role">B.E. · Computer Science Engineering</p>
+          <div class="card-divider"></div>
+          <div class="card-detail"><span>EMAIL</span><a href="mailto:1ep24cs113.punnyasubba@gmail.com">1ep24cs113.punnyasubba@gmail.com</a></div>
+          <div class="card-detail"><span>PHONE</span><a href="tel:+917076183023">+91 70761 83023</a></div>
+          <div class="card-detail"><span>LOCATION</span><strong>Bengaluru, India</strong></div>
+          <div class="card-stamp">PS<span>2026</span></div>
+        </aside>
+      </section>
+
+      <section class="switch-section" aria-label="Choose portfolio view">
+        <div>
+          <p class="eyebrow">ONE PROFILE, TWO PERSPECTIVES</p>
+          <h2>Choose your view</h2>
+        </div>
+        <div class="view-switch" role="group" aria-label="Portfolio view">
+          <button class="view-button active" id="resumeTab" data-view="resume" type="button"><span>▤</span> Resume</button>
+          <button class="view-button" id="biodataTab" data-view="biodata" type="button"><span>✳</span> Biodata</button>
+          <span class="switch-indicator" id="switchIndicator"></span>
+        </div>
+      </section>
+
+      <section class="view-panel resume-view" id="resumeView">
+        <div class="section-heading" id="about">
+          <div><p class="eyebrow">01 / INTRODUCTION</p><h2>About <em>me.</em></h2></div>
+          <p class="section-note">A little about my academic journey and what I enjoy exploring.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card">
+            <span class="number-label">01 — PROFILE</span>
+            <p>Enthusiastic Computer Science student currently pursuing B.E. at East Point Group of Institutes. Interested in AI, Machine Learning and software development. I enjoy learning new technologies and applying programming concepts through academic projects.</p>
+          </article>
+          <article class="quote-card">
+            <span class="quote-mark">“</span>
+            <p>Learn continuously.<br>Build thoughtfully.</p>
+            <span class="quote-caption">A PERSONAL APPROACH</span>
+          </article>
+        </div>
+
+        <div class="section-heading" id="education">
+          <div><p class="eyebrow">02 / ACADEMICS</p><h2>Education <em>journey.</em></h2></div>
+          <p class="section-note">Building a strong foundation in computing and technology.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-year">2024 — 2028</span>
+            <div><h3>Bachelor of Engineering</h3><p class="timeline-sub">Computer Science Engineering</p><p>East Point Group of Institutes · Bengaluru</p></div>
+            <span class="timeline-tag">CURRENT</span>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">2022 — 2024</span>
+            <div><h3>Pre-University Course</h3><p class="timeline-sub">Delhi Public School · Siliguri</p></div>
+            <span class="timeline-tag">COMPLETED</span>
+          </article>
+        </div>
+
+        <div class="section-heading" id="skills">
+          <div><p class="eyebrow">03 / CAPABILITIES</p><h2>Skills & <em>tools.</em></h2></div>
+          <p class="section-note">Technologies and strengths I have worked with or developed.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon">⌘</span><h3>Programming</h3><div class="tag-list"><span>Python</span><span>C · Basic</span><span>Java · Basic</span></div></article>
+          <article class="skill-card"><span class="skill-icon">▧</span><h3>Tools</h3><div class="tag-list"><span>Jupyter Notebook</span><span>VS Code</span><span>MS Office</span></div></article>
+          <article class="skill-card"><span class="skill-icon">✳</span><h3>Soft skills</h3><div class="tag-list"><span>Problem solving</span><span>Communication</span><span>Teamwork</span></div></article>
+        </div>
+
+        <div class="section-heading" id="projects">
+          <div><p class="eyebrow">04 / SELECTED WORK</p><h2>Academic <em>projects.</em></h2></div>
+          <p class="section-note">A practical way to explore concepts beyond the classroom.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-one"><div class="project-top"><span>PROJECT 01</span><span>AI / ML</span></div><div class="project-symbol">◉</div><h3>Facial Expression<br>Recognition using CNN</h3><p>Developed a deep learning model that detects and classifies human facial emotions using Convolutional Neural Networks and image processing techniques.</p><span class="project-foot">CONVOLUTIONAL NEURAL NETWORKS <b>↗</b></span></article>
+          <article class="project-card project-two"><div class="project-top"><span>PROJECT 02</span><span>HARDWARE / IOT</span></div><div class="project-symbol">⌗</div><h3>Smart Parking Slot<br>Detection System</h3><p>Designed a system to identify available parking spaces using sensors and automation to improve parking management.</p><span class="project-foot">SENSORS & AUTOMATION <b>↗</b></span></article>
+        </div>
+
+        <div class="section-heading">
+          <div><p class="eyebrow">05 / ADDITIONAL DETAILS</p><h2>Beyond the <em>classroom.</em></h2></div>
+        </div>
+        <div class="bottom-grid">
+          <article class="simple-card"><span class="number-label">CERTIFICATIONS</span><h3>Enterprise Design Thinking</h3><p>Practitioner</p><div class="thin-rule"></div><h3>NPTEL</h3><p>Data Structures and Algorithms Design</p></article>
+          <article class="simple-card"><span class="number-label">LANGUAGES</span><div class="language-row"><b>English</b><span>Fluent</span></div><div class="language-row"><b>Hindi</b><span>Intermediate</span></div><div class="thin-rule"></div><span class="number-label">INTERESTS</span><div class="tag-list"><span>Artificial Intelligence</span><span>Machine Learning</span><span>New technologies</span></div></article>
+        </div>
+      </section>
+
+      <section class="view-panel biodata-view hidden" id="biodataView">
+        <div class="bio-intro">
+          <div class="bio-flower">✳</div>
+          <p class="bio-kicker">A PERSONAL PROFILE</p>
+          <h2>A little more<br><em>about Punnya.</em></h2>
+          <p class="bio-lead">A curious learner with an interest in technology, creativity and continuous growth.</p>
+        </div>
+        <div class="bio-content">
+          <article class="bio-card bio-card-wide">
+            <span class="bio-label">01 · PERSONAL INTRODUCTION</span>
+            <h3>Hello, I'm Punnya Subba.</h3>
+            <p>I am pursuing a Bachelor of Engineering in Computer Science Engineering at East Point Group of Institutes, Bengaluru. I am interested in artificial intelligence, machine learning and software development. I value learning, teamwork and exploring how technology can solve everyday problems.</p>
+          </article>
+          <article class="bio-card">
+            <span class="bio-label">02 · EDUCATIONAL DETAILS</span>
+            <div class="bio-entry"><span>2024–2028</span><h3>B.E. – Computer Science Engineering</h3><p>East Point Group of Institutes, Bengaluru</p></div>
+            <div class="bio-entry"><span>2022–2024</span><h3>Pre-University Course</h3><p>Delhi Public School, Siliguri</p></div>
+          </article>
+          <article class="bio-card">
+            <span class="bio-label">03 · SKILLS & ABILITIES</span>
+            <div class="bio-pills"><span>Python</span><span>C (Basic)</span><span>Java (Basic)</span><span>Jupyter Notebook</span><span>Visual Studio Code</span><span>MS Office</span><span>Problem Solving</span><span>Communication</span><span>Teamwork</span></div>
+          </article>
+          <article class="bio-card">
+            <span class="bio-label">04 · LANGUAGES</span>
+            <div class="bio-language"><b>English</b><span>Fluent</span></div><div class="bio-language"><b>Hindi</b><span>Intermediate</span></div>
+          </article>
+          <article class="bio-card">
+            <span class="bio-label">05 · CERTIFICATIONS</span>
+            <div class="bio-entry"><h3>Enterprise Design Thinking</h3><p>Practitioner</p></div>
+            <div class="bio-entry"><h3>NPTEL</h3><p>Data Structures and Algorithms Design</p></div>
+          </article>
+          <article class="bio-card">
+            <span class="bio-label">06 · INTERESTS</span>
+            <div class="interest-list"><span>✳ Artificial Intelligence</span><span>✳ Machine Learning</span><span>✳ Learning new technologies</span></div>
+          </article>
+          <article class="bio-card bio-card-wide bio-contact">
+            <span class="bio-label">07 · GET IN TOUCH</span>
+            <h3>Let's connect.</h3>
+            <div class="bio-contact-links"><a href="mailto:1ep24cs113.punnyasubba@gmail.com">✉ 1ep24cs113.punnyasubba@gmail.com</a><a href="tel:+917076183023">☎ +91 70761 83023</a><span>⌖ Bengaluru, India</span></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="#home">PS<span>.</span></a>
+      <p>Designed with curiosity by Punnya Subba</p>
+      <a href="mailto:1ep24cs113.punnyasubba@gmail.com">SAY HELLO ↗</a>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
